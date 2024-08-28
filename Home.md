@@ -8,7 +8,7 @@
 
 * 開催場所：　
   - 25日　エンレイソウ
-  - 26日　北海道大学農学部　（総合研究棟W109)　[アクセス](https://github.com/satoxlab/hokkaido_bio_mix-up_01/wiki/%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9)
+  - 26日　北海道大学農学部　（総合研究棟W109)　[アクセス](https://github.com/satoxlab/misc/wiki/Access-to-W109)
 * 開催責任者：　
   - 中野亮平　（北海道大学大学院理学研究院）
   - 磯田玲華　（産業総合研究所）・
