@@ -7,8 +7,8 @@
 </p>
 
 * 開催場所：　
-  - 25日　エンレイソウ
-  - 26日　北海道大学農学部　（総合研究棟W109)　[アクセス](https://github.com/satoxlab/misc/wiki/Access-to-W109)
+  - 25日　[北海道大学オープンイノベーションハブ エンレイソウ](https://enreiso.ops.hokudai.ac.jp/)
+  - 26日　（調整中）　北海道大学農学部　（　[総合研究棟W109](https://github.com/satoxlab/misc/wiki/Access-to-W109)）/北海道大学理学部
 * 開催責任者：　
   - [中野亮平](https://researchmap.jp/rtnakano)　（北海道大学大学院理学研究院）
   - [磯田玲華](https://researchmap.jp/reika-isoda)　（産業総合研究所 生物プロセス研究部門）
