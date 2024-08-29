@@ -25,12 +25,10 @@
 - 一般公演: 10題程度を公募
 - ポスターセッション:
 - テクニカルセミナー
-[ニューイングランドバイオラボジャパン](https://www.neb.com/ja-jp)
-
-
-
 
 ## 参加申し込み
 [bit.ly/3Q2upye](https://docs.google.com/forms/d/1rCyK8FuOPdAv3W15EKD_fEjw8xZnjUc0WEIdC8nnkTM)
 
+## 後援
+[ニューイングランドバイオラボジャパン](https://www.neb.com/ja-jp)
 
