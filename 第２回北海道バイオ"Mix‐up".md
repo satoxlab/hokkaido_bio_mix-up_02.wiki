@@ -26,7 +26,7 @@
 - 特別講演　 <br> [菊池義智　博士（産業技術総合研究所・環境生物機能開発研究グループ）](https://bpri.aist.go.jp/staff/kikuchi-yoshitomo)<br> 「微生物の『うごき』が紡ぐ生き物たちの繋がり」<br>
 [園下将大　博士（北海道大学・遺伝子病制御研究所 がん制御学分野）](https://bmoncology.wixsite.com/mysite/masa) <br> 「がんの制御を目指して　－FLY me to amazing drugs!－」
 - 一般公演: 10+題を公募
-  - [横山涼太　氏（北海道大学・薬学研究院）](https://sites.google.com/rnabiol.com/home/members)「Cajal Body形成におけるCoilinの天然変性領域の解析」
+
 - ポスターセッション:
 - テクニカルセミナー
 
