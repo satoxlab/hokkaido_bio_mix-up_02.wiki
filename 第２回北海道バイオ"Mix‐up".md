@@ -27,7 +27,7 @@
 [園下将大　博士（北海道大学・遺伝子病制御研究所 がん制御学分野）](https://bmoncology.wixsite.com/mysite/masa) <br> 「がんの制御を目指して　－FLY me to amazing drugs!－」
 - 一般公演: 10+題を公募
   - [横山涼太　氏（北海道大学・生命科学院）](https://sites.google.com/rnabiol.com/home/members)「Cajal Body形成におけるCoilinの天然変性領域の解析」
-  - [茂木文夫　博士（北海道大学・遺伝子病制御研究所）[https://www.motegilab.com/people.html]「Collective induction of oogenesis by cytosplasmic streaming 
+  - [茂木文夫　博士（北海道大学・遺伝子病制御研究所）](https://www.motegilab.com/people.html)「Collective induction of oogenesis by cytosplasmic streaming 
 細胞質の流体力学が制御する卵母細胞の形成機構」
 
 - ポスターセッション:
