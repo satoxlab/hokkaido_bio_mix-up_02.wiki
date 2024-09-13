@@ -30,6 +30,11 @@
   - [横山涼太　氏（北海道大学・生命科学院）](https://sites.google.com/rnabiol.com/home/members)「Cajal Body形成におけるCoilinの天然変性領域の解析」
   - [茂木文夫　博士（北海道大学・遺伝子病制御研究所）](https://www.motegilab.com/people.html)「Collective induction of oogenesis by cytosplasmic streaming 
 細胞質の流体力学が制御する卵母細胞の形成機構」
+  - [平郡雄太 博士（北海道大学・農学研究院）]()「シロイヌナズナにおける"非AUG"開始コドンから始まる上流ORFの探索と役割」
+  - [鈴木隼人 博士（産業技術総合研究所・生物プロセス研究部門）](https://bpri.aist.go.jp/staff/suzuki-hayato)「孤児作物の有害二次代謝の解明と改変」
+  - [陽川憲 博士（北見工業大学・バイオ食品工学コース)](https://researchmap.jp/ken2yo/)「全身麻酔薬による植物屈性とハエトリグサ活動電位への影響」
+  - [市川晴雪 氏（北見工業大学・バイオ食品工学コース)](https://www.mtrl.kitami-it.ac.jp/~yokawaken/members.html)「地上部の青色光環境による根の伸長速度制御」
+  - [細江隼平　氏（北海道大学・農学研究院）](https://www.afpe-hu.jp/members.html)「データマイニングを用いた食品中の有害細菌の増減予測」
 
 - ポスターセッション:
 - テクニカルセミナー
