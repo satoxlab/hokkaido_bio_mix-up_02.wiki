@@ -36,6 +36,7 @@
   - [市川晴雪 氏（北見工業大学・バイオ食品工学コース)](https://www.mtrl.kitami-it.ac.jp/~yokawaken/members.html)「地上部の青色光環境による根の伸長速度制御」
   - [細江隼平　氏（北海道大学・農学研究院）](https://www.afpe-hu.jp/members.html)「データマイニングを用いた食品中の有害細菌の増減予測」
   - [高橋晃平 博士（北海道大学・工学研究院/学振PD）](https://www.eng.hokudai.ac.jp/labo/water/member_R6_Kohei_Takahashi.html)「高深度イメージング技術による、細菌コロニー形成ダイナミズムの解析」
+  - [楊光　氏（北海道大学・先端生命科学研究院）](https://altair.sci.hokudai.ac.jp/uehara_lab/member/)「ヒト全ゲノム倍加細胞における薬剤感受性の不均一化メカニズム解明」
 
 - ポスターセッション:
 - テクニカルセミナー
