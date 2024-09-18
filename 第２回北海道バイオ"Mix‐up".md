@@ -46,6 +46,7 @@
 [こちらのフォームに記入してください](https://bit.ly/476rnQ8)
 
 ## 後援
-- [ニューイングランドバイオラボジャパン](https://www.neb.com/ja-jp)
+- [ニュー・イングランド・バイオラボ　ジャパン](https://www.neb.com/ja-jp)
+- [MGI Tech Japan 株式会社](https://jp.mgi-tech.com/)
 - [株式会社フロンティア・サイエンス](http://www.frontier-science.co.jp/wp/)
 
