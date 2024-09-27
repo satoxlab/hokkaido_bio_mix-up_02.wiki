@@ -2,7 +2,7 @@
 [2024-09-26] 第２回北海道バイオ"Mix-up"は盛会に終わりました。参加者の皆さん、盛り上げていただいてありがとうございました。
 [2024-09-26] 学生発表賞は以下の3人が受賞しました：
 - 口頭発表賞: [市川晴雪 氏（北見工業大学)](https://www.mtrl.kitami-it.ac.jp/~yokawaken/members.html)「地上部の青色光環境による根の伸長速度制御」
-- ポスター発表賞: [稲垣裕介 氏（北海道大学理学部)]()「
+- ポスター発表賞: [稲垣裕介 氏（北海道大学理学部)]()<br>「
 Root microbiota interferes with host immune responses via extracellular proteins」
 - ポスター発表賞: [前田唯眞 氏（北海道大学大学院農学院）]()「冷温帯を標徴する樹木ブナの集団ゲノミクス」
 
