@@ -51,6 +51,7 @@ Root microbiota interferes with host immune responses via extracellular proteins
 
 - ポスターセッション:
 - テクニカルセミナー
+  - MGI Tech Japan 株式会社 (25日）
   - ニューイングランドバイオラボジャパン (26日）
 
 ## 参加申し込み [締切: 2024/9/17（火）]
